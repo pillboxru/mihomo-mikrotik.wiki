@@ -1,0 +1,1 @@
+[Wiki оригинального проекта](https://github.com/wiktorbgu/mihomo-mikrotik/wiki)
